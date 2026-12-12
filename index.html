@@ -1,0 +1,737 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-accent="emerald">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>RGYCSM Computer Education Centre | Karkaria &amp; Gopalpur, Birbhum</title>
+    <meta name="description"
+        content="Practical computer education and skill development in Birbhum, West Bengal. Learning centres at Karkaria More and Gopalpur More. Send an admission enquiry.">
+    <meta name="theme-color" content="#f7f4ec">
+    <!-- TODO: replace YOUR-DOMAIN with your real domain after deployment (also in og:url, og:image, robots.txt, sitemap.xml) -->
+    <link rel="canonical" href="https://YOUR-DOMAIN.netlify.app/">
+
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="RGYCSM">
+    <meta property="og:title" content="RGYCSM Computer Education Centre | Karkaria &amp; Gopalpur, Birbhum">
+    <meta property="og:description"
+        content="Practical computer education and skill development with learning centres at Karkaria More and Gopalpur More, Birbhum.">
+    <meta property="og:url" content="https://YOUR-DOMAIN.netlify.app/">
+    <meta property="og:image" content="https://YOUR-DOMAIN.netlify.app/assets/images/og-image.jpg">
+    <meta property="og:locale" content="en_IN">
+    <meta name="twitter:card" content="summary_large_image">
+
+    <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+
+    <!-- Apply saved appearance before first paint (prevents flash) -->
+    <script>
+        (function () {
+            var d = document.documentElement;
+            try {
+                var t = localStorage.getItem('rgycsm-theme');
+                var a = localStorage.getItem('rgycsm-accent');
+                if (t !== 'light' && t !== 'dark') {
+                    t = (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
+                }
+                if (['emerald', 'ocean', 'amber', 'rose'].indexOf(a) < 0) a = 'emerald';
+                d.setAttribute('data-theme', t);
+                d.setAttribute('data-accent', a);
+            } catch (e) { }
+            d.className += ' js';
+        })();
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,500..600&family=Manrope:wght@400..800&display=swap"
+        media="print" onload="this.media='all'">
+    <noscript>
+        <link rel="stylesheet"
+            href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500..700;1,9..144,500..600&family=Manrope:wght@400..800&display=swap">
+    </noscript>
+    <link rel="stylesheet" href="css/style.css">
+
+    <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationalOrganization",
+    "name": "Rajeev Gandhi Youth Computer Saksharta Mission",
+    "alternateName": "RGYCSM",
+    "description": "Computer education centre offering practical learning and skill development in Birbhum, West Bengal.",
+    "email": "todirector@rgycsmco.in",
+    "telephone": ["+919933342026", "+919647395956"],
+    "employee": { "@type": "Person", "name": "Tanmoy Mondal", "jobTitle": "Main Teacher" },
+    "location": [
+      {
+        "@type": "Place",
+        "name": "RGYCSM Karkaria Centre",
+        "address": { "@type": "PostalAddress", "streetAddress": "Karkaria More", "addressRegion": "West Bengal", "addressLocality": "Birbhum", "addressCountry": "IN" },
+        "geo": { "@type": "GeoCoordinates", "latitude": 24.100951950618736, "longitude": 87.79743266179008 }
+      },
+      {
+        "@type": "Place",
+        "name": "RGYCSM Gopalpur Centre",
+        "address": { "@type": "PostalAddress", "streetAddress": "Gopalpur More", "addressRegion": "West Bengal", "addressLocality": "Birbhum", "addressCountry": "IN" },
+        "geo": { "@type": "GeoCoordinates", "latitude": 24.144804305674523, "longitude": 87.78449530244492 }
+      }
+    ]
+  }
+  </script>
+</head>
+
+<body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <!-- ================= SVG ICON SPRITE ================= -->
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+        <defs>
+            <symbol id="logo-mark" viewBox="0 0 40 40">
+                <rect x=".75" y=".75" width="38.5" height="38.5" rx="10.5" style="fill:var(--deep);stroke:var(--gold)"
+                    stroke-width="1.5" />
+                <path d="M12 13l9 7-9 7" fill="none" stroke="#d9b866" stroke-width="3.2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                <path d="M24 28h6" stroke="#f3efe2" stroke-width="3.2" stroke-linecap="round" />
+            </symbol>
+            <symbol id="i-sun" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="5" />
+                <path
+                    d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42" />
+            </symbol>
+            <symbol id="i-moon" viewBox="0 0 24 24">
+                <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" />
+            </symbol>
+            <symbol id="i-palette" viewBox="0 0 24 24">
+                <path
+                    d="M12 2a10 10 0 1 0 0 20c1.1 0 2-.9 2-2 0-.5-.2-1-.5-1.3-.3-.4-.5-.8-.5-1.3 0-1.1.9-2 2-2h2.3A4.9 4.9 0 0 0 22 10.5C22 5.8 17.5 2 12 2z" />
+                <circle cx="7.5" cy="11" r="1" />
+                <circle cx="10" cy="7" r="1" />
+                <circle cx="15" cy="7" r="1" />
+            </symbol>
+            <symbol id="i-menu" viewBox="0 0 24 24">
+                <path d="M3 6h18M3 12h18M3 18h18" />
+            </symbol>
+            <symbol id="i-close" viewBox="0 0 24 24">
+                <path d="M18 6L6 18M6 6l12 12" />
+            </symbol>
+            <symbol id="i-phone" viewBox="0 0 24 24">
+                <path
+                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+            </symbol>
+            <symbol id="i-mail" viewBox="0 0 24 24">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                <path d="M22 6l-10 7L2 6" />
+            </symbol>
+            <symbol id="i-pin" viewBox="0 0 24 24">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+            </symbol>
+            <symbol id="i-monitor" viewBox="0 0 24 24">
+                <rect x="2" y="3" width="20" height="14" rx="2" />
+                <path d="M8 21h8M12 17v4" />
+            </symbol>
+            <symbol id="i-layers" viewBox="0 0 24 24">
+                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+            </symbol>
+            <symbol id="i-award" viewBox="0 0 24 24">
+                <circle cx="12" cy="8" r="7" />
+                <path d="M8.21 13.89L7 23l5-3 5 3-1.21-9.12" />
+            </symbol>
+            <symbol id="i-compass" viewBox="0 0 24 24">
+                <circle cx="12" cy="12" r="10" />
+                <path d="M16.24 7.76l-2.12 6.36-6.36 2.12 2.12-6.36 6.36-2.12z" />
+            </symbol>
+            <symbol id="i-briefcase" viewBox="0 0 24 24">
+                <rect x="2" y="7" width="20" height="14" rx="2" />
+                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" />
+            </symbol>
+            <symbol id="i-arrow" viewBox="0 0 24 24">
+                <path d="M5 12h14M12 5l7 7-7 7" />
+            </symbol>
+            <symbol id="i-arrow-up-right" viewBox="0 0 24 24">
+                <path d="M7 17L17 7M7 7h10v10" />
+            </symbol>
+            <symbol id="i-check" viewBox="0 0 24 24">
+                <path d="M20 6L9 17l-5-5" />
+            </symbol>
+            <symbol id="i-camera" viewBox="0 0 24 24">
+                <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z" />
+                <circle cx="12" cy="13" r="4" />
+            </symbol>
+            <symbol id="i-chevron-left" viewBox="0 0 24 24">
+                <path d="M15 18l-6-6 6-6" />
+            </symbol>
+            <symbol id="i-chevron-right" viewBox="0 0 24 24">
+                <path d="M9 18l6-6-6-6" />
+            </symbol>
+            <symbol id="i-instagram" viewBox="0 0 24 24">
+                <rect x="2" y="2" width="20" height="20" rx="5" />
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37zM17.5 6.5h.01" />
+            </symbol>
+            <symbol id="i-facebook" viewBox="0 0 24 24">
+                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+            </symbol>
+            <symbol id="i-linkedin" viewBox="0 0 24 24">
+                <path
+                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2zM4 2a2 2 0 1 1 0 4 2 2 0 0 1 0-4z" />
+            </symbol>
+            <symbol id="i-x" viewBox="0 0 24 24">
+                <path
+                    d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+            </symbol>
+            <symbol id="i-whatsapp" viewBox="0 0 24 24">
+                <path
+                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+            </symbol>
+        </defs>
+    </svg>
+
+    <!-- ================= 1. HEADER ================= -->
+    <header class="site-header" id="site-header">
+        <div class="container site-header__inner">
+            <a class="logo" href="#home" aria-label="RGYCSM – back to top">
+                <svg class="logo__mark" viewBox="0 0 40 40" width="40" height="40" aria-hidden="true">
+                    <use href="#logo-mark" />
+                </svg>
+                <span class="logo__text">
+                    <span class="logo__name">RGYCSM</span>
+                    <span class="logo__sub">Youth Computer Saksharta Mission</span>
+                </span>
+            </a>
+
+            <nav class="nav" id="primary-nav" aria-label="Primary">
+                <ul class="nav__list">
+                    <li><a class="nav__link" href="#home">Home</a></li>
+                    <li><a class="nav__link" href="#about">About Us</a></li>
+                    <li><a class="nav__link" href="#teachers">Our Teachers</a></li>
+                    <li><a class="nav__link" href="#courses">Courses &amp; Programs</a></li>
+                    <li><a class="nav__link" href="#gallery">Gallery</a></li>
+                    <li><a class="nav__link" href="#centres">Our Centres</a></li>
+                    <li><a class="nav__link" href="#contact">Contact</a></li>
+                </ul>
+                <a class="btn btn--primary btn--sm nav__cta" href="#admission">Admission Enquiry</a>
+            </nav>
+
+            <div class="header-tools">
+                <div class="palette">
+                    <button class="icon-btn" id="palette-btn" type="button" aria-haspopup="true" aria-expanded="false"
+                        aria-controls="palette-panel" aria-label="Choose accent colour">
+                        <svg class="icon">
+                            <use href="#i-palette" />
+                        </svg>
+                    </button>
+                    <div class="palette__panel" id="palette-panel" role="group" aria-label="Accent colour" hidden>
+                        <p class="palette__title">Accent colour</p>
+                        <div class="palette__grid">
+                            <button type="button" class="swatch" data-accent="emerald" aria-pressed="false"><span
+                                    class="swatch__dot"></span><span class="swatch__name">Emerald</span></button>
+                            <button type="button" class="swatch" data-accent="ocean" aria-pressed="false"><span
+                                    class="swatch__dot"></span><span class="swatch__name">Ocean Blue</span></button>
+                            <button type="button" class="swatch" data-accent="amber" aria-pressed="false"><span
+                                    class="swatch__dot"></span><span class="swatch__name">Amber Gold</span></button>
+                            <button type="button" class="swatch" data-accent="rose" aria-pressed="false"><span
+                                    class="swatch__dot"></span><span class="swatch__name">Rose Red</span></button>
+                        </div>
+                    </div>
+                </div>
+                <button class="icon-btn" id="theme-btn" type="button" aria-label="Switch to dark mode">
+                    <svg class="icon icon--moon">
+                        <use href="#i-moon" />
+                    </svg>
+                    <svg class="icon icon--sun">
+                        <use href="#i-sun" />
+                    </svg>
+                </button>
+                <button class="icon-btn nav-toggle" id="nav-toggle" type="button" aria-expanded="false"
+                    aria-controls="primary-nav" aria-label="Open menu">
+                    <svg class="icon icon--open">
+                        <use href="#i-menu" />
+                    </svg>
+                    <svg class="icon icon--close">
+                        <use href="#i-close" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main">
+
+        <!-- ================= 2. HERO ================= -->
+        <section class="hero" id="home" aria-labelledby="hero-title">
+            <div class="hero__lines" aria-hidden="true"></div>
+            <div class="container hero__grid">
+                <div class="hero__copy">
+                    <p class="hero__identity"><span class="hero__rule" aria-hidden="true"></span>Rajeev Gandhi Youth
+                        Computer Saksharta Mission</p>
+                    <h1 class="hero__title" id="hero-title">
+                        <span class="hero__line">Build Digital <span class="mark">Skills</span>.</span>
+                        <span class="hero__line"><em>Shape</em> Your Future.</span>
+                    </h1>
+                    <p class="hero__lead">Discover practical computer education and skill development with experienced
+                        guidance at our learning centres in Karkaria and Gopalpur, Birbhum.</p>
+                    <div class="hero__cta">
+                        <a class="btn btn--primary btn--lg" href="#courses">Explore Our Programs <span
+                                class="btn__icon"><svg class="icon">
+                                    <use href="#i-arrow" />
+                                </svg></span></a>
+                        <a class="btn btn--ghost btn--lg" href="#admission">Admission Enquiry</a>
+                    </div>
+                    <p class="hero__note"><svg class="icon">
+                            <use href="#i-phone" />
+                        </svg> Prefer to talk? <a data-phone="0" href="tel:+919933342026">+91 99333 42026</a></p>
+
+                    <dl class="stats">
+                        <div class="stat">
+                            <dt>Years of Experience</dt>
+                            <dd>6–7</dd>
+                        </div>
+                        <div class="stat">
+                            <dt>Students Taught</dt>
+                            <dd>1,000+</dd>
+                        </div>
+                        <div class="stat">
+                            <dt>Learning Centres</dt>
+                            <dd>2</dd>
+                        </div>
+                    </dl>
+                </div>
+
+                <div class="hero__visual" id="hero-visual">
+                    <div class="hero__frame" aria-hidden="true"></div>
+                    <div class="hero__arch" id="hero-arch">
+                        <div class="hero__label" aria-hidden="true"><span>RGYCSM</span><small>Computer Education</small>
+                        </div>
+                        <div class="hero__art" id="hero-art" aria-hidden="true">
+                            <svg viewBox="0 0 320 250" focusable="false">
+                                <rect x="20" y="8" width="280" height="176" rx="14" fill="#efe9d8" />
+                                <rect x="32" y="20" width="256" height="152" rx="8" style="fill:var(--deep-2)" />
+                                <circle cx="46" cy="34" r="3.5" fill="#d9b866" />
+                                <circle cx="58" cy="34" r="3.5" fill="#f3efe2" opacity=".45" />
+                                <circle cx="70" cy="34" r="3.5" fill="#f3efe2" opacity=".45" />
+                                <rect x="46" y="52" width="96" height="8" rx="4" fill="#f3efe2" opacity=".9" />
+                                <rect x="46" y="70" width="132" height="6" rx="3" fill="#f3efe2" opacity=".38" />
+                                <rect x="46" y="84" width="112" height="6" rx="3" fill="#f3efe2" opacity=".38" />
+                                <rect x="46" y="98" width="72" height="6" rx="3" fill="#f3efe2" opacity=".38" />
+                                <rect x="190" y="48" width="84" height="58" rx="8" fill="#d9b866" opacity=".92" />
+                                <path d="M200 94l14-16 12 10 18-22" fill="none" style="stroke:var(--deep)"
+                                    stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+                                <rect x="46" y="124" width="228" height="8" rx="4" fill="#f3efe2" opacity=".14" />
+                                <rect x="46" y="124" width="150" height="8" rx="4" fill="#d9b866" />
+                                <rect x="46" y="146" width="44" height="14" rx="7" fill="#f3efe2" opacity=".85" />
+                                <path d="M140 184h40l8 22h-56z" fill="#efe9d8" />
+                                <rect x="110" y="204" width="100" height="8" rx="4" fill="#efe9d8" />
+                                <rect x="40" y="224" width="240" height="22" rx="7" fill="#f3efe2" opacity=".16" />
+                                <path d="M54 235h212" stroke="#f3efe2" stroke-opacity=".55" stroke-width="6"
+                                    stroke-linecap="round" stroke-dasharray="14 8" />
+                            </svg>
+                        </div>
+                    </div>
+
+                    <div class="hero__chip hero__chip--top">
+                        <svg class="icon">
+                            <use href="#i-pin" />
+                        </svg>
+                        <span><strong>Two learning centres</strong>Karkaria · Gopalpur, Birbhum</span>
+                    </div>
+                    <div class="hero__chip hero__chip--bottom">
+                        <svg class="icon">
+                            <use href="#i-monitor" />
+                        </svg>
+                        <span><strong>Practical learning</strong>Hands-on computer practice</span>
+                    </div>
+                    <div class="hero__seal" aria-hidden="true">
+                        <svg viewBox="0 0 120 120" focusable="false">
+                            <defs>
+                                <path id="seal-path" d="M60,60 m-45,0 a45,45 0 1,1 90,0 a45,45 0 1,1 -90,0" />
+                            </defs>
+                            <g class="hero__seal-ring">
+                                <text font-size="10.5" font-weight="700" letter-spacing="1.6" style="fill:var(--text)">
+                                    <textPath href="#seal-path" textLength="276" lengthAdjust="spacing">RGYCSM ·
+                                        KARKARIA · GOPALPUR · BIRBHUM ·</textPath>
+                                </text>
+                            </g>
+                            <circle cx="60" cy="60" r="27" style="fill:var(--deep)" />
+                            <path d="M51 51l10 9-10 9" fill="none" stroke="#d9b866" stroke-width="4"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                            <path d="M65 71h9" stroke="#f3efe2" stroke-width="4" stroke-linecap="round" />
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= 3. ABOUT ================= -->
+        <section class="section section--alt about" id="about" aria-labelledby="about-title">
+            <div class="container about__grid">
+                <div class="about__aside reveal">
+                    <p class="eyebrow">About Us</p>
+                    <h2 class="section-title" id="about-title">Computer education built on practice, patience and
+                        personal guidance.</h2>
+                    <div class="about__figure">
+                        <span class="about__big">1,000+</span>
+                        <span class="about__cap">students taught by Tanmoy Mondal over approximately 6–7 years of
+                            teaching</span>
+                    </div>
+                </div>
+                <div class="about__body reveal" style="--d:80ms">
+                    <p class="lead">Rajeev Gandhi Youth Computer Saksharta Mission, or RGYCSM, is a computer education
+                        centre serving students in Birbhum, West Bengal, from two learning centres at Karkaria More and
+                        Gopalpur More.</p>
+                    <p>Our focus is simple: to help students become confident, capable computer users. We concentrate on
+                        practical learning, so students spend time working on the computer alongside the theory, and on
+                        skill development that can be used in study, work and everyday life.</p>
+                    <p>The centre is led by Tanmoy Mondal, who has approximately 6–7 years of teaching experience and
+                        has taught more than 1,000 students. He works with a teaching team of three, including two
+                        female teachers, so that students receive attention and guidance as they learn.</p>
+                    <ul class="facts">
+                        <li><span class="facts__k">Our focus</span><span class="facts__v">Computer education, practical
+                                learning and skill development</span></li>
+                        <li><span class="facts__k">Teaching team</span><span class="facts__v">Three teachers, led by
+                                Tanmoy Mondal</span></li>
+                        <li><span class="facts__k">Learning centres</span><span class="facts__v">Karkaria More and
+                                Gopalpur More, Birbhum</span></li>
+                    </ul>
+                    <a class="link-arrow" href="#teachers">Meet our teachers <svg class="icon">
+                            <use href="#i-arrow" />
+                        </svg></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= 4. WHY CHOOSE US ================= -->
+        <section class="section on-deep why" id="why" aria-labelledby="why-title">
+            <div class="container">
+                <div class="section-head reveal">
+                    <p class="eyebrow">Why Choose Us</p>
+                    <h2 class="section-title" id="why-title">What you can expect when you learn with us.</h2>
+                </div>
+                <div class="why__grid">
+                    <article class="feature reveal">
+                        <span class="feature__num" aria-hidden="true">01</span>
+                        <span class="feature__icon"><svg class="icon">
+                                <use href="#i-monitor" />
+                            </svg></span>
+                        <h3>Computer Education</h3>
+                        <p>Step-by-step teaching that helps students become comfortable with computers and everyday
+                            digital tools.</p>
+                    </article>
+                    <article class="feature reveal" style="--d:70ms">
+                        <span class="feature__num" aria-hidden="true">02</span>
+                        <span class="feature__icon"><svg class="icon">
+                                <use href="#i-layers" />
+                            </svg></span>
+                        <h3>Skill Development</h3>
+                        <p>Practice-led sessions designed to turn what you learn into skills you can actually use.</p>
+                    </article>
+                    <article class="feature reveal" style="--d:140ms">
+                        <span class="feature__num" aria-hidden="true">03</span>
+                        <span class="feature__icon"><svg class="icon">
+                                <use href="#i-award" />
+                            </svg></span>
+                        <h3>Certificate Courses</h3>
+                        <p>Certificate-oriented learning options. Ask us which courses are currently available and what
+                            each one involves.</p>
+                    </article>
+                    <article class="feature reveal" style="--d:210ms">
+                        <span class="feature__num" aria-hidden="true">04</span>
+                        <span class="feature__icon"><svg class="icon">
+                                <use href="#i-compass" />
+                            </svg></span>
+                        <h3>Student Guidance</h3>
+                        <p>Teachers who help you choose a learning path that suits your goals, and support you along the
+                            way.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= 5. COURSES & PROGRAMS ================= -->
+        <section class="section courses" id="courses" aria-labelledby="courses-title">
+            <div class="container">
+                <div class="section-head reveal">
+                    <p class="eyebrow">Courses &amp; Programs</p>
+                    <h2 class="section-title" id="courses-title">Learning paths for every stage.</h2>
+                    <p class="lead">Choose a category to see what it covers. Specific course names, duration, fees and
+                        eligibility are confirmed directly by our team.</p>
+                </div>
+                <div id="programs-root" class="programs">
+                    <noscript>
+                        <p>Please enable JavaScript to browse programme categories, or contact us directly for course
+                            details.</p>
+                    </noscript>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= 6. TEACHERS ================= -->
+        <section class="section section--alt teachers" id="teachers" aria-labelledby="teachers-title">
+            <div class="container">
+                <div class="section-head reveal">
+                    <p class="eyebrow">Our Teachers</p>
+                    <h2 class="section-title" id="teachers-title">Meet the teaching team.</h2>
+                    <p class="lead">Three teachers, one male and two female, guide students at RGYCSM.</p>
+                </div>
+                <div id="teachers-root">
+                    <noscript>
+                        <p>Please enable JavaScript to view teacher profiles.</p>
+                    </noscript>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= 7. GALLERY ================= -->
+        <section class="section gallery" id="gallery" aria-labelledby="gallery-title">
+            <div class="container">
+                <div class="section-head reveal">
+                    <p class="eyebrow">Gallery</p>
+                    <h2 class="section-title" id="gallery-title">Life at our centres.</h2>
+                    <p class="lead" id="gallery-intro">Classrooms, students, teachers, activities and events.</p>
+                </div>
+                <div id="gallery-root">
+                    <noscript>
+                        <p>Please enable JavaScript to view the gallery.</p>
+                    </noscript>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= 8. LEARNING CENTRES ================= -->
+        <section class="section section--alt centres" id="centres" aria-labelledby="centres-title">
+            <div class="container">
+                <div class="section-head reveal">
+                    <p class="eyebrow">Our Learning Centres</p>
+                    <h2 class="section-title" id="centres-title">Two centres in Birbhum, close to you.</h2>
+                </div>
+                <div class="centres__grid">
+                    <article class="centre reveal">
+                        <header class="centre__head">
+                            <span class="centre__no">Centre 01</span>
+                            <h3>Karkaria Centre</h3>
+                            <p class="centre__addr"><svg class="icon">
+                                    <use href="#i-pin" />
+                                </svg> Karkaria More, Birbhum, West Bengal.</p>
+                        </header>
+                        <div class="map">
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d260.4685954674027!2d87.79743266179008!3d24.100951950618736!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39f9f5bf0c83ff4b%3A0xdd87002ca8ff2dd!2sRajeev%20Gandhi%20Youth%20Computer%20Training%20Centre!5e0!3m2!1sen!2sin!4v1797004995953!5m2!1sen!2sin"
+                                title="Map of the Karkaria Centre, Karkaria More, Birbhum" width="600" height="450"
+                                style="border:0;" allowfullscreen="" loading="lazy"
+                                referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                        </div>
+                        <div class="centre__actions">
+                            <a class="btn btn--primary btn--sm" href="#admission" data-enquire-centre="Karkaria">Enquire
+                                for this centre</a>
+                            <a class="btn btn--ghost btn--sm"
+                                href="https://www.google.com/maps/search/?api=1&amp;query=24.100951950618736%2C87.79743266179008"
+                                target="_blank" rel="noopener noreferrer">Get directions <svg class="icon">
+                                    <use href="#i-arrow-up-right" />
+                                </svg></a>
+                        </div>
+                    </article>
+
+                    <article class="centre reveal" style="--d:90ms">
+                        <header class="centre__head">
+                            <span class="centre__no">Centre 02</span>
+                            <h3>Gopalpur Centre</h3>
+                            <p class="centre__addr"><svg class="icon">
+                                    <use href="#i-pin" />
+                                </svg> Gopalpur More, Birbhum, West Bengal.</p>
+                        </header>
+                        <div class="map">
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d780.2564362205825!2d87.78449530244492!3d24.144804305674523!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2sin!4v1796999462138!5m2!1sen!2sin"
+                                title="Map of the Gopalpur Centre, Gopalpur More, Birbhum" width="600" height="450"
+                                style="border:0;" allowfullscreen="" loading="lazy"
+                                referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                        </div>
+                        <div class="centre__actions">
+                            <a class="btn btn--primary btn--sm" href="#admission" data-enquire-centre="Gopalpur">Enquire
+                                for this centre</a>
+                            <a class="btn btn--ghost btn--sm"
+                                href="https://www.google.com/maps/search/?api=1&amp;query=24.144804305674523%2C87.78449530244492"
+                                target="_blank" rel="noopener noreferrer">Get directions <svg class="icon">
+                                    <use href="#i-arrow-up-right" />
+                                </svg></a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= 9. ADMISSION ENQUIRY ================= -->
+        <section class="section on-deep admission" id="admission" aria-labelledby="admission-title">
+            <div class="container admission__grid">
+                <div class="admission__intro reveal">
+                    <p class="eyebrow">Admission Enquiry</p>
+                    <h2 class="section-title" id="admission-title">Start with a simple enquiry.</h2>
+                    <p class="lead">Tell us who is interested and which course you would like to know about. We will
+                        take it from there on WhatsApp.</p>
+                    <ol class="steps">
+                        <li><span class="steps__n">1</span><span>Fill in the short form.</span></li>
+                        <li><span class="steps__n">2</span><span>WhatsApp opens with your message already
+                                written.</span></li>
+                        <li><span class="steps__n">3</span><span>Press <strong>Send</strong> in WhatsApp to deliver your
+                                enquiry.</span></li>
+                    </ol>
+                </div>
+
+                <div class="form-card reveal" style="--d:90ms">
+                    <form id="enquiry-form" novalidate>
+                        <div class="field">
+                            <label for="f-name">Student Name</label>
+                            <input class="input" id="f-name" name="name" type="text" autocomplete="name" maxlength="60"
+                                required aria-describedby="err-name" placeholder="e.g. Full name of the student">
+                            <p class="field__error" id="err-name" aria-live="polite"></p>
+                        </div>
+                        <div class="field">
+                            <label for="f-phone">Phone Number</label>
+                            <input class="input" id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel"
+                                maxlength="18" required aria-describedby="err-phone"
+                                placeholder="10-digit mobile number">
+                            <p class="field__error" id="err-phone" aria-live="polite"></p>
+                        </div>
+                        <div class="field">
+                            <label for="f-course">Course of Interest</label>
+                            <select class="input" id="f-course" name="course" required aria-describedby="err-course">
+                                <option value="">Select a course…</option>
+                            </select>
+                            <p class="field__error" id="err-course" aria-live="polite"></p>
+                        </div>
+                        <fieldset class="field field--set" aria-describedby="err-centre">
+                            <legend>Preferred Centre</legend>
+                            <div class="segmented">
+                                <input type="radio" name="centre" id="c-karkaria" value="Karkaria" class="sr-only">
+                                <label for="c-karkaria">Karkaria</label>
+                                <input type="radio" name="centre" id="c-gopalpur" value="Gopalpur" class="sr-only">
+                                <label for="c-gopalpur">Gopalpur</label>
+                            </div>
+                            <p class="field__error" id="err-centre" aria-live="polite"></p>
+                        </fieldset>
+                        <div class="field">
+                            <label for="f-message">Additional Message <span class="optional">(optional)</span></label>
+                            <textarea class="input" id="f-message" name="message" rows="3" maxlength="500"
+                                placeholder="Anything you would like us to know"></textarea>
+                        </div>
+                        <button class="btn btn--whatsapp btn--lg btn--block" type="submit"><svg class="icon icon--fill">
+                                <use href="#i-whatsapp" />
+                            </svg> Send Enquiry via WhatsApp</button>
+                        <p class="form-note">This form opens WhatsApp with your details filled in. Your enquiry is
+                            <strong>not delivered until you press Send</strong> in WhatsApp.</p>
+                        <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- ================= 10. CONTACT ================= -->
+        <section class="section contact" id="contact" aria-labelledby="contact-title">
+            <div class="container contact__grid">
+                <div class="reveal">
+                    <p class="eyebrow">Contact Us</p>
+                    <h2 class="section-title" id="contact-title">We would be glad to hear from you.</h2>
+                    <p class="lead">Call, message or email us to ask about courses, admissions or visiting a centre.</p>
+                    <div class="contact__visit">
+                        <h3>Visit a centre</h3>
+                        <p><strong>Karkaria Centre</strong><br>Karkaria More, Birbhum, West Bengal.</p>
+                        <p><strong>Gopalpur Centre</strong><br>Gopalpur More, Birbhum, West Bengal.</p>
+                        <a class="link-arrow" href="#centres">See maps &amp; directions <svg class="icon">
+                                <use href="#i-arrow" />
+                            </svg></a>
+                    </div>
+                </div>
+                <div class="contact__list reveal" id="contact-list" style="--d:90ms">
+                    <noscript>
+                        <p>Phone: 9933342026, 9647395956<br>WhatsApp: 9933342026<br>Email: todirector@rgycsmco.in</p>
+                    </noscript>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ================= 11. FOOTER ================= -->
+    <footer class="site-footer on-deep">
+        <div class="container">
+            <div class="footer__grid">
+                <div class="footer__brand">
+                    <a class="logo logo--footer" href="#home" aria-label="RGYCSM – back to top">
+                        <svg class="logo__mark" viewBox="0 0 40 40" width="40" height="40" aria-hidden="true">
+                            <use href="#logo-mark" />
+                        </svg>
+                        <span class="logo__text"><span class="logo__name">RGYCSM</span></span>
+                    </a>
+                    <p>Rajeev Gandhi Youth Computer Saksharta Mission is a computer education centre in Birbhum, West
+                        Bengal, focused on practical learning and skill development.</p>
+                    <ul class="social" id="social-list" hidden></ul>
+                </div>
+                <nav class="footer__col" aria-label="Footer">
+                    <h2 class="footer__h">Quick links</h2>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#teachers">Our Teachers</a></li>
+                        <li><a href="#courses">Courses &amp; Programs</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#centres">Our Centres</a></li>
+                        <li><a href="#admission">Admission Enquiry</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+                <div class="footer__col">
+                    <h2 class="footer__h">Contact</h2>
+                    <ul id="footer-contact"></ul>
+                </div>
+                <div class="footer__col">
+                    <h2 class="footer__h">Our centres</h2>
+                    <ul>
+                        <li><strong>Karkaria Centre</strong><br>Karkaria More, Birbhum, West Bengal.</li>
+                        <li><strong>Gopalpur Centre</strong><br>Gopalpur More, Birbhum, West Bengal.</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p class="footer__copy">&copy; <span id="year">2026</span> Rajeev Gandhi Youth Computer Saksharta
+                    Mission. All rights reserved.</p>
+                <p class="footer__credit">Made with ❤️</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ================= FLOATING BUTTONS ================= -->
+    <div class="float" aria-label="Quick contact">
+        <a class="float__btn float__btn--wa" id="float-wa" href="https://wa.me/919933342026" target="_blank"
+            rel="noopener noreferrer" aria-label="Chat on WhatsApp" title="Chat on WhatsApp">
+            <svg class="icon icon--fill">
+                <use href="#i-whatsapp" />
+            </svg>
+        </a>
+        <a class="float__btn float__btn--call" id="float-call" href="tel:+919933342026" aria-label="Call us"
+            title="Call us">
+            <svg class="icon">
+                <use href="#i-phone" />
+            </svg>
+        </a>
+    </div>
+
+    <!-- ================= LIGHTBOX ================= -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo preview" hidden>
+        <button class="lightbox__btn lightbox__close" type="button" aria-label="Close preview"><svg class="icon">
+                <use href="#i-close" />
+            </svg></button>
+        <button class="lightbox__btn lightbox__prev" type="button" aria-label="Previous photo"><svg class="icon">
+                <use href="#i-chevron-left" />
+            </svg></button>
+        <figure class="lightbox__fig">
+            <img id="lightbox-img" src="" alt="">
+            <figcaption id="lightbox-cap"></figcaption>
+        </figure>
+        <button class="lightbox__btn lightbox__next" type="button" aria-label="Next photo"><svg class="icon">
+                <use href="#i-chevron-right" />
+            </svg></button>
+    </div>
+
+    <script src="js/site-data.js"></script>
+    <script src="js/script.js" defer></script>
+</body>
+
+</html>
